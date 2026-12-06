@@ -1,0 +1,11 @@
+Source: Open-Elevation API, actual user run; values transcribed from console output.
+Distance: 3069.340399260291 m
+Ascent: 755.564453 m
+Descent: 8.257691 m
+Max/min gradient: 106.1584501598662%, -19.370116322097157%
+Mean absolute gradient: 25.829589662018222%
+Mechanical work: 592966.9827144 J
+Nodes, max reference deviation, held-out RMSE
+10,67.550626,28.281845
+15,62.358605,25.985798
+20,7.397053,7.395106
