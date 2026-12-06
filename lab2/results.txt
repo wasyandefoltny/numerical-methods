@@ -1,0 +1,3 @@
+Newton=265.190476190; factorial=265.190476190
+fixed_interval: n=5 max_error=0.4383526205; n=10 max_error=0.3002811298; n=20 max_error=8.5756326485
+fixed_step: n=5 max_error=0.0222816230; n=10 max_error=0.0740991270; n=20 max_error=7.1811743523
