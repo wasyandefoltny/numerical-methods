@@ -1,0 +1,4 @@
+Best degree: 10
+MSE: 2.843214070048306
+Forecast months 25–27: 16.21767736, 121.85474835, 506.31985151
+Unstable extrapolation; not reliable temperature estimates.
